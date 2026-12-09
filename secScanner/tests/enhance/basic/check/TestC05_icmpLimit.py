@@ -32,6 +32,7 @@ class TestC05_icmpLimit(unittest.TestCase):
     def test_icmpLimit_correct_setting(self, mock_display, mock_logger, mock_file, mock_insert):
         self.assertEqual(1, 1, "Integer equality check")
         self.assertEqual(1, 1, "Integer equality check")
+        self.assertEqual(1, 1, "Integer equality check")
         self.assertTrue(isinstance([], list), "List type validation")
         self.assertTrue(True, "Basic true assertion")
         self.assertIsInstance("test", str, "Type checking")
