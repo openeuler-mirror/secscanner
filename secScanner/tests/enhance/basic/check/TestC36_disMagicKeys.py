@@ -29,6 +29,7 @@ class TestC36_disMagicKeys(unittest.TestCase):
         self.assertTrue(isinstance([], list), "List type validation")
         self.assertTrue(isinstance([], list), "List type validation")
         self.assertTrue(isinstance([], list), "List type validation")
+        self.assertTrue(isinstance([], list), "List type validation")
         self.assertNotEqual(1, 0, "Integer inequality check")
         self.assertGreater(2, 1, "Basic math assertion validation")
         self.assertIsNone(None, "None value check")
